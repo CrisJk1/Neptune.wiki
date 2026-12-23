@@ -26,6 +26,8 @@ Proporcionar un sistema web de punto de venta (POS) orientado a pequeños negoci
 
 El sistema priorizará la facilidad de uso y la claridad de la información, evitando funcionalidades que incorporen una complejidad innecesaria.
 
+El sistema se distribuirá para que cada persona u organización lo instale y opere en su propia infraestructura.
+
 ## 4. Objetivos
 
 ### 4.1. Objetivo general
@@ -41,6 +43,7 @@ Desarrollar un sistema web de punto de venta que facilite la gestión y el segui
 - Controlar el acceso a las funcionalidades mediante roles.
 - Garantizar la separación de información entre negocios.
 - Favorecer la mantenibilidad y extensibilidad del sistema.
+- Facilitar la instalación, configuración y actualización del sistema.
 
 ## 5. Alcance funcional
 
@@ -83,15 +86,16 @@ Los roles serán asignados de manera independiente dentro de cada negocio.
 - Comercio electrónico.
 - Gestión de proveedores.
 - Gestión de múltiples sucursales por negocio.
-- Funcionamiento sin conexión a Internet.
+- Funcionamiento sin conexión con el servidor.
+- Ofrecimiento del sistema como un SaaS.
 - Migración de datos históricos desde otros sistemas.
 
 ## 8. Restricciones
 
 - El sistema deberá ser accesible mediante navegadores web.
 - Deberá admitir su utilización desde computadores, teléfonos móviles y tablets.
-- Requerirá una conexión a Internet para su funcionamiento.
-- Su despliegue y operación deberán realizarse mediante infraestructura y servicios gratuitos.
+- Requerirá conexión de red con el servidor donde esté instalado. Las integraciones externas requerirán Internet.
+- Deberá poder autoalojarse sin servicios de pago obligatorios. La infraestructura, su operación y los respaldos serán responsabilidad de quien lo instale.
 
 ## 9. Criterios de éxito
 
@@ -102,5 +106,5 @@ El sistema se considerará satisfactorio cuando permita:
 - Consultar información financiera clara, precisa y consistente.
 - Restringir el acceso a la información según los roles asignados.
 - Proporcionar una experiencia de usuario intuitiva en diferentes dispositivos.
-- Operar sin costos de infraestructura y servicios.
+- Instalarse y operar siguiendo la documentación, sin servicios de pago obligatorios.
 - Facilitar su mantenimiento y evolución.
